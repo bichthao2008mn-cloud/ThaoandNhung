@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thực hành Tin học 12 - Mũi Né</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: #7EA1D5; /* Tone màu sáng */
+            color: #2c3e50;
+        }
+
+        h1 { font-size: 28px; text-align: center; margin: 0; color: #ffffff; }
+        h2 { text-align: center; color: #1a5276; margin-top: 30px; }
+        p { font-size: 15px; }
+        .bold { font-weight: bold; }
+        .italic { font-style: italic; }
+		
+        .bg-dark {
+            background-color: #1a5276; /* Xanh đậm */
+            color: white;
+            padding: 35px 20px;
+        }
+
+        .bg-light {
+            background-color: #ffffff; /* Xanh nhạt/Trắng */
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #d1d9e0;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Lưới 2x2 giống mẫu */
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            border: 1px solid #ccc; /* Viền khung */
+            border-radius: 8px; /* Bo góc */
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            background: #fff;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.05); /* Bóng đổ */
+        }
+
+        .card img {
+            width: 80px; /* Kích cỡ ảnh nhỏ giống mẫu */
+            height: 80px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-right: 15px;
+        }
+
+        .card h3 { margin: 0; font-size: 16px; color: #1a5276; }
+        .card p { margin: 5px 0 0; font-size: 13px; color: #666; }
+
+        #important-box {
+            background-color: #e8f4fd; /* Ưu tiên màu nền riêng */
+            border-left: 5px solid #1a5276;
+            padding: 15px;
+            margin-bottom: 25px;
+            font-weight: bold; /* Độ dày chữ */
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: #fff;
+        }
+        th { background: #1a5276; color: white; padding: 10px; text-align: left; }
+        td { border: 1px solid #ddd; padding: 10px; font-size: 14px; }
+
+        .form-section {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .form-row { display: flex; gap: 10px; margin-bottom: 10px; }
+		input, textarea { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        
+        button {
+            background: #1a5276; color: white; border: none; padding: 10px 25px;
+            cursor: pointer; border-radius: 4px; font-weight: bold;
+        }
+
+        nav { background: #143d59; padding: 10px; text-align: center; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-size: 13px; }
+
+        footer {
+            background: #143d59; color: white; text-align: center; padding: 25px;
+            margin-top: 40px; font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="bg-dark">
+        <h1>Chào Mừng Đến Với Cách Chúng Tôi Giữ Lửa Trong Học Tập</h1>
+        <p class="italic" style="text-align: center; color: #bbdefb; margin-top: 5px;">"Trang web giúp bạn tích cực hơn."</p>
+    </header>
+
+    <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#">Giới thiệu</a>
+        <a href="#">Hoàn thiện bản thân</a>
+        <a href="#">Hoạt động</a>
+        <a href="#">Liên hệ</a>
+    </nav>
+
+    <div style="max-width: 900px; margin: auto; padding: 20px;">
+        
+        <h2>PHẦN NỘI DUNG CHÍNH</h2>
+
+        <div id="important-box">
+            Việc học không chỉ giúp con người tiếp thu kiến thức mà còn là con đường quan trọng
+			để hoàn thiện bản thân. Thông qua học tập, mỗi người rèn luyện tư duy, kỷ luật và khả 
+			năng vượt qua khó khăn. Học giúp ta hiểu rõ giá trị của bản thân, mở rộng tầm nhìn và 
+			từng bước trưởng thành hơn trong suy nghĩ lẫn hành động. Vì vậy, học tập chính là nền 
+			tảng giúp con người phát triển toàn diện và hướng tới một tương lai tốt đẹp hơn.
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <img src="https://i.imgur.com/4Co7Pal.jpeg" alt="Ảnh 1">
+                <div>
+                    <h3>Đọc sách</h3>
+                    <p>Mở rộng kiến thức và tư duy.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://i.imgur.com/QRE42mn.png" alt="Ảnh 2">
+                <div>
+                    <h3>Làm bài tập</h3>
+                    <p>Rèn luyện khả năng tư duy logic.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://i.imgur.com/U5F01TU.jpeg" alt="Ảnh 3">
+                <div>
+                    <h3>Học ngoại ngữ</h3>
+                    <p>Nâng cao kỹ năng giao tiếp.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://i.imgur.com/FUY5s0J.jpeg" alt="Ảnh 4">
+                <div>
+                    <h3>Tìm hiểu công nghệ</h3>
+                    <p>Bắt kịp xu hướng hiện đại.</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 40px;">Bố cục hiển thị dạng bảng</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>STT</th>
+                    <th>Hạng mục</th>
+					<th>Mô tả chi tiết</th>
+                    <th>Liên kết</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Lợi ích của việc học</td>
+                    <td>Học tập một phần là để tích lũy thông tin, kiến thức, kỹ năng nhằm tạo 
+					ra sản phẩm hay dịch vụ có ích cho xã hội.</td>
+                    <td><a href="#" style="color:#1a5276;">Xem chi tiết</a></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Những khó khăn phải đối mặt</td>
+                    <td>Khó khăn trong việc quản lý thời gian</td>
+                    <td><a href="#" style="color:#1a5276;">Xem chi tiết</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="form-section">
+            <h3>Góp ý cho trang</h3>
+            <div class="form-row">
+                <input type="text" id="name" placeholder="Họ và tên *">
+                <input type="email" placeholder="Email *">
+            </div>
+            <textarea id="msg" rows="3" placeholder="Nội dung góp ý..."></textarea>
+            <br><br>
+            <button id="submitBtn">Gửi góp ý</button>
+            <p id="alertMsg" style="display:none; color: green; font-weight: bold; margin-top:10px;">
+                ✔ Thông báo: Ý kiến của bạn đã được ghi nhận!
+            </p>
+        </div>
+
+    </div>
+	<h3>Danh sách góp ý</h3>
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>STT</th>
+        <th>Họ và tên</th>
+        <th>Email</th>
+        <th>Nội dung góp ý</th>
+    </tr>
+	<tr> 
+	    <td>1</td>
+		<td>Nguyen Thi A</td>
+		<td>bb@mm.com</td>
+		<td>.....</td>
+	</tr> 
+	<tr> 
+        <td>2</td>
+        <td>Nguyen Thi B</td>
+        <td>nnn@gam.com</td>
+        <td>......</td>		
+    <tbody id="bangGopY">
+    </tbody>
+</table>
+    <footer>
+        <p><b>Về website:</b>Chào Mừng Đến Với Cách Chúng Tôi Giữ Lửa Trong Học Tập</p>
+        <p>Liên hệ:thaoandnhungn@gmail.com| Hotline: 0984563416</p>
+        <p>© 2026 Công Ty Trách Nhiệm Không Thành Viên</p>
+    </footer>
+
+    <script>
+        document.getElementById('submitBtn').onclick = function() {
+            var name = document.getElementById('name').value;
+            if(name !== "") {
+                document.getElementById('alertMsg').style.display = 'block';
+                alert("Chào " + name + "! Cảm ơn bạn đã đóng góp ý kiến.");
+            } else {
+                alert("Vui lòng nhập tên!");
+            }
+        };
+    </script>
+
+</body>
+</html>
